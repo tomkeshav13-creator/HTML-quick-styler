@@ -1,0 +1,15 @@
+1. HTML Quick Style requires a text editor like Visual Studio Code or Notepad to write the code.
+
+
+2. A web browser such as Google Chrome or Mozilla Firefox is needed to view the webpage.
+
+
+3. Basic knowledge of HTML tags and CSS properties is required.
+
+
+4. Styles can be applied using inline, internal, or external CSS.
+
+
+5. Common style properties include color, font-size, background-color, and text-align.
+
+
